@@ -1,0 +1,20 @@
+! name: Transactional Email, DNS & Deliverability Engineering
+! description: Boosts IETF email/DNS RFCs, package registries, GitHub SDKs/MCP servers, Hacker News discussions, and technical deliverability docs.
+! public: true
+! author: FairMailer Engineering (github.com/fairmailer)
+! homepage: https://fairmailer.com/tools/dns-check
+! avatar: #14532d
+
+! Standards, registries & code
+$boost=6,site=datatracker.ietf.org
+$boost=5,site=github.com
+$boost=4,site=npmjs.com
+$boost=4,site=pypi.org
+$boost=4,site=news.ycombinator.com
+
+! Technical email & DNS references
+$boost=4,site=dmarc.org
+$boost=4,site=docs.aws.amazon.com
+$boost=4,site=fairmailer.com
+/r/selfhosted/$boost=3,site=reddit.com
+/r/webdev/$boost=3,site=reddit.com

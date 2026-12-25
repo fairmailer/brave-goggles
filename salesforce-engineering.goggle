@@ -1,0 +1,31 @@
+! name: Salesforce Apex, Flow & Open-Source Engineering
+! description: Prioritizes official Salesforce developer docs, Salesforce Stack Exchange, GitHub 2GP repositories, and hands-on Flow/Apex engineering references while downranking generic SEO content farms.
+! public: true
+! author: FairMailer Engineering (github.com/fairmailer)
+! homepage: https://fairmailer.com/integrations/salesforce
+! issues: https://github.com/fairmailer/fairmailer-salesforce/issues
+! avatar: #0b5cab
+
+! Primary documentation & Q&A archives
+$boost=6,site=developer.salesforce.com
+$boost=6,site=salesforce.stackexchange.com
+$boost=5,site=help.salesforce.com
+$boost=5,site=trailhead.salesforce.com
+
+! Open-source packages & trusted community engineering blogs
+$boost=4,site=github.com
+$boost=4,site=unofficialsf.com
+$boost=4,site=salesforcebreak.com
+$boost=4,site=sfben.com
+/salesforce/$boost=4,site=fairmailer.com
+/integrations/salesforce$boost=4,site=fairmailer.com
+/tools/spf-generator$boost=4,site=fairmailer.com
+
+! Community discussions
+/r/salesforce/$boost=3,site=reddit.com
+
+! Downrank generic affiliate review aggregators on technical queries
+$downrank=4,site=softwarefinder.com
+$downrank=3,site=capterra.com
+$downrank=3,site=getapp.com
+$downrank=3,site=getapp.ca
